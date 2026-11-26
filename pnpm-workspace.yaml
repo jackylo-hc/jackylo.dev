@@ -21,10 +21,11 @@ minimumReleaseAgeExclude:
   - '@next/swc-win32-x64-msvc@16.3.3'
   - next@16.3.3
   - iconoir-react@7.12.1
-  - '@types/node@26.4.0 || 26.4.1 || 26.6.4'
+  - '@types/node@26.4.0 || 26.4.1 || 26.6.4 || 26.6.11'
   - '@types/react-dom@19.2.7'
   - postcss@8.5.28
   - '@vercel/speed-insights@2.1.0'
+  - '@types/react@19.3.3'
 onlyBuiltDependencies:
   - '@vercel/speed-insights'
   - sharp
