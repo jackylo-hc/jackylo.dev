@@ -25,6 +25,15 @@ export const metadata: Metadata = {
   authors: {
     name: 'Jacky Lo',
   },
+  alternates: {
+    types: {
+      'text/markdown': [{ url: '/ai', title: 'Agent-readable profile' }],
+    },
+  },
+  other: {
+    rel: 'describedby',
+    url: '/llms.txt',
+  },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

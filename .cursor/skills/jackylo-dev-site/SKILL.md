@@ -5,15 +5,20 @@ description: How to update, extend, and debug the jackylo.dev portfolio site (Ne
 
 # jackylo.dev portfolio site
 
-A single-page, data-driven personal portfolio. One route, one rendering
-component, and four JSON files that hold all the content. Almost every
+A single-page, data-driven personal portfolio. The homepage is one rendering
+component, and four JSON files hold almost all the content. Agent-readable
+routes reuse the same JSON via `src/lib/agent-profile.ts`. Almost every
 "update" is a data edit; almost every "bug" is a data edit that broke a
 type, a key, or an asset path.
 
 ## Architecture at a glance
 
-- **One route**: `src/app/page.tsx` renders everything —
+- **Homepage**: `src/app/page.tsx` renders everything —
   profile card → experience timeline → project grid → education list.
+- **Agent profile**: `GET /ai` returns markdown generated from the same
+  `src/data/*.json` files (`src/app/ai/route.ts`).
+- **llms.txt index**: `GET /llms.txt` points agents to `/ai` and key links
+  (`src/app/llms.txt/route.ts`, builder in `src/lib/agent-profile.ts`).
 - **Content is data**, not JSX: `src/data/profile.json`,
   `projects.json`, `experiences.json`, `education.json`.
 - **Rich text is an HTML string**, rendered with `parseHtml(...)` from
@@ -36,6 +41,8 @@ type, a key, or an asset path.
 ## File map
 
 - `src/app/page.tsx` — all page sections and markup
+- `src/app/ai/route.ts`, `src/app/llms.txt/route.ts` — agent-readable markdown endpoints
+- `src/lib/agent-profile.ts` — builds `/ai` and `/llms.txt` bodies from `src/data/*.json`
 - `src/app/layout.tsx` — `<Metadata>`, Inconsolata font, Vercel Analytics + Speed Insights
 - `src/app/globals.css` — `@import "tailwindcss"`, `@theme` color tokens, border-color compat layer
 - `src/data/*.json` — all content (see recipes below)
