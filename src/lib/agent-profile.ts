@@ -2,8 +2,9 @@ import education from '@/data/education.json'
 import experiences from '@/data/experiences.json'
 import profile from '@/data/profile.json'
 import projects from '@/data/projects.json'
+import { SITE_URL } from '@/lib/site'
 
-export const SITE_URL = 'https://jackylo.dev'
+export { SITE_URL }
 export const CONTACT_EMAIL = 'jackylo.hc@gmail.com'
 
 export function htmlToMarkdown(html: string): string {

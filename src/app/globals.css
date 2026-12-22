@@ -7,7 +7,28 @@
   --color-themeLightBlue: #99dcff;
   --color-themeWhite: #f1f1e6;
   --color-themeOrange: #ed982a;
-  --color-themeGray: #374955;
+  --color-themeGray: var(--theme-text);
+  --color-themePage: var(--theme-page);
+  --color-themeSurface: var(--theme-surface);
+  --color-themeDivider: var(--theme-divider);
+  --color-themeRing: var(--theme-ring);
+}
+
+:root,
+[data-theme="light"] {
+  --theme-text: #374955;
+  --theme-page: #ffffff;
+  --theme-surface: #f8fafc;
+  --theme-divider: #e2e8f0;
+  --theme-ring: #f1f5f9;
+}
+
+[data-theme="dark"] {
+  --theme-text: #e2e8f0;
+  --theme-page: #0f1c22;
+  --theme-surface: #1a2f38;
+  --theme-divider: #334155;
+  --theme-ring: #243b44;
 }
 
 /*
