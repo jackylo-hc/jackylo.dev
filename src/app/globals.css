@@ -12,6 +12,10 @@
   --color-themeSurface: var(--theme-surface);
   --color-themeDivider: var(--theme-divider);
   --color-themeRing: var(--theme-ring);
+  --color-themeSkillText: var(--theme-skill-text);
+  --color-themeSkillBg: var(--theme-skill-bg);
+  --color-themeSkillRing: var(--theme-skill-ring);
+  --color-themeSkillBorder: var(--theme-skill-border);
 }
 
 :root,
@@ -21,6 +25,10 @@
   --theme-surface: #f8fafc;
   --theme-divider: #e2e8f0;
   --theme-ring: #f1f5f9;
+  --theme-skill-text: #006284;
+  --theme-skill-bg: #99dcff33;
+  --theme-skill-ring: #99dcff80;
+  --theme-skill-border: #99dcff80;
 }
 
 [data-theme="dark"] {
@@ -29,6 +37,10 @@
   --theme-surface: #1a2f38;
   --theme-divider: #334155;
   --theme-ring: #243b44;
+  --theme-skill-text: #ccefff;
+  --theme-skill-bg: #00628466;
+  --theme-skill-ring: #99dcff66;
+  --theme-skill-border: #99dcff66;
 }
 
 /*

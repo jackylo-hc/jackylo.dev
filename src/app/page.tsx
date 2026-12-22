@@ -52,7 +52,7 @@ export default function Home() {
           <div className="p-4 flex gap-2 flex-wrap pt-0!">
             {profile.skills.map((item) => (
               <div
-                className="inline-flex px-2 py-0.5 text-xs border ring-1 bg-themeLightBlue/20 ring-inset ring-themeLightBlue/50 rounded-md text-themeBlue font-bold"
+                className="inline-flex px-2 py-0.5 text-xs border border-themeSkillBorder ring-1 bg-themeSkillBg ring-inset ring-themeSkillRing rounded-md text-themeSkillText font-bold"
                 key={item}
               >
                 {item}
